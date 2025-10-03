@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 29,
+    "duration": "per month",
+    "description": "Perfect for beginners who want access to essential facilities.",
+    "features": [
+      "Access to gym equipment",
+      "Locker facility",
+      "1 personal training session",
+      "Free WiFi",
+      "Access from 8 AM - 8 PM",
+      "Basic fitness assessment",
+      "Mobile app check-in"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 49,
+    "duration": "per month",
+    "description": "Ideal for regular fitness enthusiasts looking for extra support.",
+    "features": [
+      "Access to all equipment",
+      
+      "3 personal training sessions",
+      "Locker & shower facility",
+      "Extended gym hours (6 AM - 11 PM)",
+      "Monthly progress tracking",
+      "Access to yoga & zumba classes",
+      "Free guest pass (1 per month)"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 79,
+    "duration": "per month",
+    "description": "For serious fitness lovers who want full access and premium services.",
+    "features": [
+      "Unlimited access to gym & classes",
+      "Dedicated personal trainer",
+      "Nutrition & diet consultation",
+      "Free gym merchandise",
+      "Priority support",
+      "Access to premium lounge",
+      "24/7 gym access",
+      "Massage & recovery sessions",
+      "Custom workout plan",
+      "Free entry to fitness events"
+    ]
+  }
+]
